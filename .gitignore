@@ -1,0 +1,13 @@
+# Raw and generated data (see "Data" in the README)
+/data/
+
+# Gephi export, recreated by 15_export_gephi.py
+*.gexf
+
+# Temporary files and editor settings
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store

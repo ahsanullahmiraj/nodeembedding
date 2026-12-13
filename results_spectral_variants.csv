@@ -1,0 +1,3 @@
+method,NMI,ARI,largest_cluster
+"spectral (no row normalization, as step 09)",0.0951,0.0045,11870
+"spectral (row-normalized, Ng-Jordan-Weiss)",0.3716,0.1706,4418

@@ -1,0 +1,4 @@
+Method,NMI,ARI
+spectral,0.0951,0.0045
+deepwalk,0.421,0.2752
+node2vec,0.4454,0.2977
